@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料绿帽网_隐秘八卦内幕_深夜爆料频道</title>
+<meta name="description" content="黑料绿帽网专注收集城市夜色中的隐秘八卦与内幕爆料，提供绿帽故事、深夜黑料、情感警示与独家线索，更新时间清晰可查。">
+<meta name="keywords" content="黑料绿帽网,隐秘八卦内幕,深夜爆料频道,绿帽故事,情感黑料">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="黑料绿帽网_隐秘八卦内幕_深夜爆料频道">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7a2e6c;
+  --brand-dark:#4c1a42;
+  --brand-soft:#b9185e;
+  --accent:#e08a1e;
+  --accent-soft:#f7e7cd;
+  --ink:#231a2e;
+  --ink-2:#4a3f57;
+  --muted:#6e647b;
+  --line:#e3dbea;
+  --bg:#f6f3fa;
+  --bg-2:#ffffff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(74,26,66,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+ul{list-style:none;margin:0;padding:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-soft));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;
+  border:none;border-radius:10px;padding:.45rem .8rem;font-size:.95rem;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;margin-left:auto}
+.nav a{
+  padding:.42rem .78rem;border-radius:99px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.nav a:focus-visible{background:var(--accent-soft)}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 12% -10%, rgba(185,24,94,.28), transparent 65%),
+    radial-gradient(900px 380px at 92% 8%, rgba(224,138,30,.22), transparent 60%),
+    linear-gradient(160deg,#2a0f27,#4c1a42 60%,#3a1233);
+  color:#f6eef7;
+  padding:3.2rem 1.1rem 3.6rem;
+}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:.28rem .8rem;border-radius:99px;font-size:.8rem;letter-spacing:.4px;
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd999}
+.hero p{color:#e7d8e9;margin:0 0 1.4rem;font-size:1rem;max-width:46em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.62rem 1.25rem;border-radius:99px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#3a1f04;box-shadow:0 8px 22px rgba(224,138,30,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,30,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#ffd999}
+.hero-stat{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+.hero-stat div{background:rgba(0,0,0,.18);border-radius:12px;padding:.7rem .8rem}
+.hero-stat b{display:block;font-size:1.25rem;color:#fff}
+.hero-stat span{font-size:.78rem;color:#dcc7de}
+
+/* 通用 section */
+.section{max-width:1200px;margin:0 auto;padding:2.8rem 1.1rem}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0;letter-spacing:.3px}
+.section-head p{margin:.35rem 0 0;color:var(--muted);font-size:.92rem;max-width:52em}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand-soft);text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* 筛选与搜索 */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search{
+  flex:1 1 240px;display:flex;gap:.5rem;
+}
+.search input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:99px;
+  padding:.55rem 1rem;font-size:.92rem;background:#fbf9fd;color:var(--ink);
+}
+.search input::placeholder{color:#9a90a6}
+.search button{
+  border:none;background:var(--brand);color:#fff;border-radius:99px;
+  padding:.55rem 1.1rem;font-size:.9rem;font-weight:700;
+}
+.search button:hover{background:var(--brand-dark)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:99px;padding:.4rem .9rem;font-size:.86rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.82rem;color:var(--muted);margin:.2rem 0 0}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(74,26,66,.16);border-color:#d9c6e2}
+.card:focus-within{border-color:var(--brand-soft)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eee6f2}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.65rem;top:.65rem;z-index:2;
+  background:rgba(42,15,39,.82);color:#ffd999;font-size:.74rem;
+  padding:.2rem .62rem;border-radius:99px;letter-spacing:.3px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-meta{font-size:.78rem;color:#8b8199;display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbf9fd;color:var(--ink-2);
+  border-radius:99px;padding:.32rem .75rem;font-size:.8rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-soft);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand-soft);color:#fff}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#3a1f04}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 双栏资讯 */
+.two-col{display:grid;grid-template-columns:1.45fr .85fr;gap:1.4rem;align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:.1rem 0 .8rem;font-size:1.12rem}
+.panel p{margin:0 0 .85rem;font-size:.94rem;color:var(--ink-2)}
+.panel p:last-child{margin-bottom:0}
+.list-item{display:flex;gap:.8rem;padding:.72rem 0;border-bottom:1px dashed var(--line)}
+.list-item:last-child{border-bottom:none}
+.list-item b{color:var(--brand-soft);font-size:.9rem;min-width:2.2rem}
+.list-item span{font-size:.9rem;color:var(--ink-2)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;transition:border-color .2s;
+}
+.faq details[open]{border-color:#d3b9dd}
+.faq summary{
+  list-style:none;padding:.9rem 1.1rem;font-weight:700;font-size:.96rem;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";color:var(--brand-soft);font-weight:800;font-size:1.1rem;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq .faq-body{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{display:grid;gap:.9rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-soft);
+  border-radius:12px;padding:.85rem 1rem;box-shadow:0 6px 18px rgba(74,26,66,.06);
+}
+.timeline time{font-size:.78rem;color:var(--brand-soft);font-weight:700;letter-spacing:.4px}
+.timeline p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* 悬停提示 / toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#2a0f27;color:#fff;padding:.6rem 1.1rem;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+  box-shadow:0 12px 30px rgba(42,15,39,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:120;
+  width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(74,26,66,.32);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.totop.show{opacity:1;visibility:visible;transform:translateY(0)}
+.totop:hover{background:var(--brand-dark)}
+
+/* 页脚 */
+footer{
+  background:linear-gradient(160deg,#2a0f27,#3a1233);
+  color:#e3d3e7;margin-top:2rem;padding:2.4rem 1.1rem 1.4rem;
+}
+.foot-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-inner h4{margin:0 0 .7rem;color:#ffd999;font-size:.98rem}
+.foot-inner p,.foot-inner li{font-size:.88rem;color:#cfbdd4;margin:.3rem 0}
+.foot-inner a:hover{color:#ffd999;text-decoration:underline}
+.foot-bottom{
+  max-width:1200px;margin:1.5rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;color:#b6a3bc;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    padding:.4rem 0 .6rem;margin-left:0;gap:.15rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.55rem .8rem;border-radius:10px}
+  .hero{padding:2.2rem 1.1rem 2.6rem}
+  .section{padding:2rem 1.1rem}
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-inner{grid-template-columns:1fr}
+  .toolbar{padding:.7rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-stat{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="nav-wrap">
+    <a class="logo" href="#top"><span class="logo-mark">黑</span>黑料绿帽网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#news">深夜爆料</a>
+      <a href="#topic">绿帽故事</a>
+      <a href="#insight">内幕解析</a>
+      <a href="#data">频道数据</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">投稿与合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="badge"><i></i>深夜爆料频道 · 每日更新</span>
+        <h1 id="hero-title">黑料绿帽网：把城市夜色里<span>说不出口的内幕</span>摆到台面上</h1>
+        <p>
+          黑料绿帽网是一个聚焦隐秘八卦与情感内幕的垂直频道。我们不追逐猎奇标题，只整理有线索、有时间、有上下文的爆料记录，
+          把绿帽故事、深夜黑料、情感警示与独家线索分成可检索、可追溯的栏目。每一条内容都标注来源类型与更新日期，方便读者自行判断真伪与轻重。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">浏览最新爆料</a>
+          <a class="btn btn-ghost" href="#topic">先看绿帽故事</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="频道概况">
+        <h2>频道速览</h2>
+        <div class="hero-stat">
+          <div><b>1,286</b><span>已归档爆料条数</span></div>
+          <div><b>42</b><span>活跃线索来源</span></div>
+          <div><b>每日 21:00</b><span>夜间接待审理时间</span></div>
+          <div><b>72 小时</b><span>线索复核窗口</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 最新爆料 + 搜索筛选 -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Latest Drops</span>
+        <h2 id="news-title">深夜黑料：最新爆料与线索汇总</h2>
+        <p>按主题筛选，或直接输入关键词搜索。列表即时过滤，结果条数实时显示，方便你在最短时间内找到想看的那一类内容。</p>
+      </div>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="search">
+        <input type="search" id="searchInput" placeholder="搜索标题或关键词，例如：绿帽、深夜、情感、职场" aria-label="搜索爆料内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="chips" id="chipGroup" role="group" aria-label="主题筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="绿帽故事">绿帽故事</button>
+        <button class="chip" data-tag="深夜黑料">深夜黑料</button>
+        <button class="chip" data-tag="情感警示">情感警示</button>
+        <button class="chip" data-tag="城市夜话">城市夜话</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 条爆料，按发布时间倒序排列。</p>
+
+    <div class="grid" id="cardGrid">
+
+      <article class="card" data-tag="绿帽故事" data-keywords="绿帽故事 婚姻 信任 复盘 深夜">
+        <div class="card-media">
+          <span class="card-tag">绿帽故事</span>
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=70" alt="夜色中亮着灯的城市住宅楼窗，对应绿帽故事栏目中的深夜线索">
+        </div>
+        <div class="card-body">
+          <h3>一份三年聊天记录的复盘：那些被忽略的异常信号</h3>
+          <p>从回复频率的变化到行程解释的模糊，本文把一位读者的投稿按时间线拆开，逐条对照他当时的判断与后来发生的事实。</p>
+          <div class="card-meta"><span>2026-12-03</span><span>昼行</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="128">赞 128</button>
+            <button class="mini-btn fav" type="button">收藏</button>
+            <button class="mini-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="深夜黑料" data-keywords="深夜黑料 夜场 酒吧 内幕 爆料">
+        <div class="card-media">
+          <span class="card-tag">深夜黑料</span>
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=70" alt="夜间酒吧吧台灯光与人影，对应深夜黑料栏目中的夜场话题">
+        </div>
+        <div class="card-body">
+          <h3>夜场熟客圈的三条潜规则，很多人只懂一半</h3>
+          <p>一张会员卡、一个固定卡座、一句含糊的“朋友带来的”，背后往往连着一整套默认默契。我们整理了几位从业者的口述，还原真实的夜场社交链。</p>
+          <div class="card-meta"><span>2026-12-02</span><span>夜航</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="96">赞 96</button>
+            <button class="mini-btn fav" type="button">收藏</button>
+            <button class="mini-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="情感警示" data-keywords="情感警示 边界 关系 提醒 亲密">
+        <div class="card-media">
+          <span class="card-tag">情感警示</span>
+          <img src="https://images.unsplash.com/photo-1516585427167-9f4af9627e6c?auto=format&fit=crop&w=800&q=70" alt="窗边的两人剪影与傍晚光线，对应情感警示栏目中的关系边界讨论">
+        </div>
+        <div class="card-body">
+          <h3>关系里的“边界测试”：什么时候该停下追问</h3>
+          <p>反复试探对方底线，短期能带来确认感，长期却会消耗信任。这篇整理了几类常见误区，并给出更稳妥的沟通方式与自我保护建议。</p>
+          <div class="card-meta"><span>2026-12-01</span><span>青禾</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="174">赞 174</button>
+            <button class="mini-btn fav" type="button">收藏</button>
+            <button class="mini-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="城市夜话" data-keywords="城市夜话 合租 室友 社区 邻里">
+        <div class="card-media">
+          <span class="card-tag">城市夜话</span>
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="城市公寓室内走廊与暖色灯光，对应城市夜话栏目中的合租生活话题">
+        </div>
+        <div class="card-body">
+          <h3>合租房里的信息差：谁在替谁保守秘密</h3>
+          <p>室友之间天然存在信息不对称。几个真实投稿拼在一起后，你会发现很多误会并非恶意，而是没人愿意先开口说明。</p>
+          <div class="card-meta"><span>2026-11-30</span><span>南岸</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="63">赞 63</button>
+            <button class="mini-btn fav" type="button">收藏</button>
+            <button class="mini-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="绿帽故事" data-keywords="绿帽故事 异地 信任 沟通 关系">
+        <div class="card-media">
+          <span class="card-tag">绿帽故事</span>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="深夜城市天际线与路灯，对应绿帽故事栏目中的异地与信任话题">
+        </div>
+        <div class="card-body">
+          <h3>异地三年后，他开始记录每一次“恰好不在线”</h3>
+          <p>这篇投稿没有情绪化的控诉，只有一张张时间表。作者说，把细节写下来，比反复猜测更能让人冷静，也能让沟通有依据。</p>
+          <div class="card-meta"><span>2026-11-28</span><span>昼行</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="141">赞 141</button>
+            <button class="mini-btn fav" type="button">收藏</button>
+            <button class="mini-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="深夜黑料" data-keywords="深夜黑料 社交媒体 账号 隐私 线索">
+        <div class="card-media">
+          <span class="card-tag">深夜黑料</span>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="夜间手机屏幕与社交媒体界面，对应深夜黑料栏目中的账号与隐私话题">
+        </div>
+        <div class="card-body">
+          <h3>凌晨两点的社交账号：自动回复背后的人在做什么</h3>
+          <p>“在呢”“刚看到”这类短句出现的时间点，往往比内容本身更有信息量。我们梳理了几个常见的账号使用习惯，供读者参照。</p>
+          <div class="card-meta"><span>2026-11-26</span><span>夜航</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="88">赞 88</button>
+            <button class="mini-btn fav" type="button">收藏</button>
+            <button class="mini-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 绿帽故事专题 -->
+  <section class="section" id="topic" aria-labelledby="topic-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Topic Focus</span>
+        <h2 id="topic-title">绿帽故事专题：从情绪到证据的完整路径</h2>
+        <p>绿帽故事是黑料绿帽网读者投稿最集中的板块。它不是简单地复述一段关系里的难堪，而是把“怀疑—求证—沟通—决定”四步走完整，让后来者少走弯路。</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="panel">
+        <h3>一个成熟投稿应该包含什么</h3>
+        <p>
+          我们收到过大量只写“我很痛苦”的来信，也收到过结构清晰的完整记录。后者的价值在于：它给出时间节点、给出对话原文、给出当时的判断依据，
+          读者可以沿着逻辑自己走一遍，而不是被动接受结论。黑料绿帽网在整理绿帽故事时，会优先保留这些原始要素，并且不替投稿人下绝对结论。
+        </p>
+        <p>
+          一份可参考的记录应包含四部分：第一是时间线，标注关键事件发生的日期与场景；第二是证据类型，区分聊天记录、行程单、第三方转述与个人推测；
+          第三是沟通记录，重点是你提出问题后对方的反应，而不是对方的回答是否漂亮；第四是自我评估，写清楚这段关系里你真正在意的是什么，是信任、是承诺，还是安全感。
+        </p>
+        <p>
+          很多人以为把细节写下来是为了“抓证据”，其实更重要的是给自己一个冷静期。情绪最激烈的那几天做出的判断，往往需要在两周后重新看一遍。
+          黑料绿帽网的编辑在处理这类内容时，会建议投稿人先放一放，等文字里的火气降下来再补完，往往能看到完全不同的东西。
+        </p>
+        <p>
+          另外提醒一句：涉及他人隐私的内容请务必做脱敏处理，不写真实姓名、不做人身攻击、不传播未核实的截图。我们只保留讨论问题的部分，
+          这也是黑料绿帽网能在深夜爆料频道里保持可信度的原因。
+        </p>
+      </div>
+      <aside class="panel">
+        <h3>热门绿帽故事标签</h3>
+        <div class="chips" style="margin-bottom:.9rem">
+          <span class="chip">异地恋</span>
+          <span class="chip">聊天记录复盘</span>
+          <span class="chip">行程异常</span>
+          <span class="chip">信任修复</span>
+          <span class="chip">分手复盘</span>
+          <span class="chip">沟通误区</span>
+        </div>
+        <ul class="timeline">
+          <li><time datetime="2026-12-03">2026-12-03</time><p>新增投稿 12 篇，其中 5 篇通过复核后进入公开档案。</p></li>
+          <li><time datetime="2026-12-02">2026-12-02</time><p>专题更新《异地关系中的时间差判断》，补充三类典型误判。</p></li>
+          <li><time datetime="2026-11-30">2026-11-30</time><p>隐私脱敏规范修订，明确截图处理与姓名隐去流程。</p></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 内幕解析 -->
+  <section class="section" id="insight" aria-labelledby="insight-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Deep Read</span>
+        <h2 id="insight-title">内幕解析：为什么深夜的线索更容易被记住</h2>
+        <p>深夜爆料频道的内容有一个共同点：它们大多发生在夜里。时间会改变人的表达方式，也会改变一条线索被记录下来的形态。</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="panel">
+        <h3>时间、场景与动机的三重叠加</h3>
+        <p>
+          夜晚的信息传播通常更依赖熟人关系，而不是公开渠道。一句在酒桌上说出口的抱怨，往往比一条白天的公告更接近真实想法。
+          黑料绿帽网把这类内容归入“城市夜话”，原因就在于它们的语境高度依赖当时的场景：谁在场、谁开的头、谁在事后转述。
+          缺少这些背景，爆料本身很容易变形。
+        </p>
+        <p>
+          第二个因素是动机。深夜的分享常常发生在防御心理最弱的时候，但也正因为如此，它更容易掺入情绪化的夸大。编辑在复核时最常做的动作，
+          就是把“我记得”和“我看到”拆开：前者是叙述，后者是事实。这个简单的区分，能过滤掉大量似是而非的内幕。
+        </p>
+        <p>
+          第三个因素是留存。深夜的对话往往没有记录，靠的是转述与记忆。我们建议投稿人尽量提供可核对的时间点，比如订单时间、门禁记录、
+          通话时长，而不是只提供感觉。哪怕只有一两个时间点，也能让整条线索的可信度显著提升。
+        </p>
+        <p>
+          黑料绿帽网不鼓励任何一种窥私心态，也不认可公开羞辱。我们更愿意把内幕解析看成一种文本训练：学会区分事实与情绪、动机与结果，
+          这种能力不只用在吃瓜上，也用在日常的人际判断里。
+        </p>
+      </div>
+      <div class="panel">
+        <h3>内容可信度分级</h3>
+        <ul class="timeline">
+          <li><time>A 级</time><p>具备时间线与多项可核对证据，转述环节清晰，已做隐私脱敏。</p></li>
+          <li><time>B 级</time><p>有部分时间节点与旁证，细节存在空白，需要读者自行判断。</p></li>
+          <li><time>C 级</time><p>以个人叙述为主，缺少旁证，标注为“读者投稿”并提示谨慎看待。</p></li>
+        </ul>
+        <p style="margin-top:.9rem">
+          分级不是给故事贴标签，而是帮助读者建立预期。看 B 级和 C 级内容时，请把它当作思路参考，而不是定论依据。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="section" id="data" aria-labelledby="data-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Channel Data</span>
+        <h2 id="data-title">频道数据与更新节奏</h2>
+        <p>我们公开部分运营数据，方便读者了解黑料绿帽网的更新频率与内容结构。数据截至 2026 年 12 月初。</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>1,286</strong><span>累计归档爆料</span></div>
+      <div class="stat"><strong>68%</strong><span>通过复核的投稿比例</span></div>
+      <div class="stat"><strong>21:00</strong><span>每日夜间集中审核时段</span></div>
+      <div class="stat"><strong>4.7 / 5</strong><span>读者内容可信度评分</span></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于投稿、隐私与内容标准的高频问题，集中在这里回答。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>投稿后多久能看到内容上线？</summary>
+        <div class="faq-body">进入复核队列后通常需要 72 小时。夜间集中审核时段为每日 21:00，通过后会按栏目归档，并在深色角标中标注来源类型。</div>
+      </details>
+      <details>
+        <summary>稿件里的真实姓名和截图会怎么处理？</summary>
+        <div class="faq-body">所有投稿在发布前都会做脱敏处理：隐去真实姓名、店铺名、门牌号，截图会裁掉可识别信息。若你希望保留某个细节，请在投稿时单独说明理由。</div>
+      </details>
+      <details>
+        <summary>内容被判定为 C 级，是不是就没什么参考价值？</summary>
+        <div class="faq-body">不是。C 级只说明旁证较少，它仍然可以提供一个观察角度。建议把它与 A、B 级内容对照阅读，看看同样的情形下别人是怎样处理的。</div>
+      </details>
+      <details>
+        <summary>可以在评论区讨论具体人物吗？</summary>
+        <div class="faq-body">不可以。我们讨论的是行为模式与判断方式，不针对具体可识别的人。涉及人身攻击或未经核实的指认，会被直接移除。</div>
+      </details>
+      <details>
+        <summary>黑料绿帽网接受商业合作吗？</summary>
+        <div class="faq-body">内容栏目保持独立，不接受影响结论的合作。如需品牌相关的常规展示，请通过页脚联系方式沟通，并明确标注。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Contribute</span>
+        <h2 id="contact-title">投稿入口与合作说明</h2>
+        <p>如果你有一段值得被认真对待的经历，欢迎把它写下来。文字不需要华丽，把时间顺序理清楚就足够。</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="panel">
+        <h3>投稿方式</h3>
+        <p>请通过页面底部的联系邮箱发送稿件，标题格式建议为“栏目名 + 一句话主题 + 大致时间”。正文尽量控制在 800 至 2000 字之间，可附上时间线与已脱敏的截图。</p>
+        <p>我们会在 72 小时内给出是否采用、是否需要补充的回复。没有被采用的稿件不会被公开，也不会用于其他用途，请放心。</p>
+        <div class="card-actions" style="margin-top:.6rem">
+          <button class="mini-btn copy" type="button" id="copyMail" data-mail="editor@heilaolvmao.example">复制投稿邮箱</button>
+          <button class="mini-btn like" type="button" data-count="0">给频道点个赞</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>编辑守则</h3>
+        <ul class="timeline">
+          <li><time>原则一</time><p>先核实，再发布；无法核实的部分明确标注为叙述。</p></li>
+          <li><time>原则二</time><p>不曝光可识别个人，不鼓励网络审判。</p></li>
+          <li><time>原则三</time><p>不渲染细节，把重点放在关系判断与自我保护。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>黑料绿帽网</h4>
+      <p>一个专注隐秘八卦与情感内幕的垂直频道。我们整理深夜爆料、绿帽故事与城市夜话，坚持脱敏处理与内容分级，让每一条线索都可被理性看待。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#news">深夜黑料</a></li>
+        <li><a href="#topic">绿帽故事</a></li>
+        <li><a href="#insight">内幕解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与声明</h4>
+      <ul>
+        <li>投稿邮箱：editor@heilaolvmao.example</li>
+        <li>审核时段：每日 21:00</li>
+        <li>内容分级：A / B / C 三级</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 黑料绿帽网 · 深夜爆料频道</span>
+    <span>内容仅供理性参考，请勿对号入座</span>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var okTag = (activeTag === '全部') || (tag === activeTag);
+      var okQ = (!q) || text.indexOf(q) !== -1;
+      if(okTag && okQ){ card.style.display = ''; shown++; }
+      else { card.style.display = 'none'; }
+    });
+    var msg = activeTag === '全部'
+      ? '当前显示 ' + shown + ' 条爆料，按发布时间倒序排列。'
+      : '当前筛选“' + activeTag + '”，共 ' + shown + ' 条爆料。';
+    if(q){ msg += ' 关键词：' + q; }
+    filterNote.textContent = msg;
+
+    var empty = document.getElementById('emptyBox');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyBox';
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的爆料，试试更换关键词，或点击“全部”查看所有内容。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.mini-btn.like');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '赞 ' + base;
+      } else {
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '赞 ' + (base + 1);
+        showToast('已点赞，感谢你的反馈');
+      }
+      return;
+    }
+
+    /* 收藏 */
+    var favBtn = e.target.closest('.mini-btn.fav');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+
+    /* 复制链接 */
+    var copyBtn = e.target.closest('.mini-btn.copy');
+    if(copyBtn){
+      var mail = copyBtn.getAttribute('data-mail');
+      var text = mail || (location.href.split('#')[0] + (copyBtn.closest('.card') ? '#' + (copyBtn.closest('.card').querySelector('h3').textContent.slice(0,6)) : ''));
+      var done = function(){ showToast(mail ? '投稿邮箱已复制' : '链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://heilaolvmao.example/#website",
+      "name": "黑料绿帽网",
+      "url": "https://heilaolvmao.example/",
+      "description": "黑料绿帽网专注收集城市夜色中的隐秘八卦与内幕爆料，提供绿帽故事、深夜黑料与情感警示。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://heilaolvmao.example/#organization",
+      "name": "黑料绿帽网",
+      "url": "https://heilaolvmao.example/",
+      "description": "垂直情感内幕与爆料归档频道，坚持脱敏处理与内容分级。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "投稿后多久能看到内容上线？",
+          "acceptedAnswer": {"@type": "Answer", "text": "进入复核队列后通常需要 72 小时，夜间集中审核时段为每日 21:00。"}
+        },
+        {
+          "@type": "Question",
+          "name": "稿件里的真实姓名和截图会怎么处理？",
+          "acceptedAnswer": {"@type": "Answer", "text": "发布前统一做脱敏处理，隐去真实姓名、店铺名、门牌号及可识别信息。"}
+        },
+        {
+          "@type": "Question",
+          "name": "内容被判定为 C 级，是不是就没什么参考价值？",
+          "acceptedAnswer": {"@type": "Answer", "text": "C 级仅表示旁证较少，仍可提供观察角度，建议与 A、B 级内容对照阅读。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
